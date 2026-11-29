@@ -72,7 +72,7 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 
 ## OUTPUT
 ![IIMAGE](https://github.com/lakshika180928/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/main/Screenshot%202026-11-30%20001823.png)
-
+![IMAGE](https://github.com/lakshika180928/EX.No.2.1-CREATE-A-3D-SOLID-MODEL-FROM-ISOMETRIC-DRAWING/blob/main/Updated%20Engineering%20Title%20Block%20Drawing.png)
 
 
 ## RESULT: 
